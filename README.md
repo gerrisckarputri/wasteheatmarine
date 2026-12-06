@@ -10,7 +10,7 @@ Tiga produk berurutan, masing-masing dengan bagian efisiensi energi umum dan bag
 2. **Waste Heat Action Plan & Expert Matching** (Putuskan): rencana tindakan berprioritas dan rekomendasi mitra pelaksana.
 3. **Energy & Waste Heat Performance Monitoring** (Buktikan): laporan bulanan.
 
-Dibuat dengan HTML, CSS, dan JavaScript murni, tanpa framework dan tanpa build step.
+Dibuat dengan HTML, CSS, dan JavaScript murni, tanpa framework dan tanpa build step. Font: Plus Jakarta Sans (judul) dan Inter (teks), dimuat dari CDN jsDelivr.
 
 ## Struktur folder
 
@@ -49,10 +49,10 @@ Cari teks berikut di `index.html` dan ganti dengan data asli:
 
 | Placeholder    | Lokasi                         | Isi dengan                  |
 |----------------|--------------------------------|-----------------------------|
-| `[ISI-EMAIL]`  | topbar dan footer (Kontak)     | email kontak kelompok       |
-| `[ISI-WA]`     | topbar dan footer (Kontak)     | nomor WhatsApp              |
 | `[ISI-IG]`     | footer (Kontak)                | akun Instagram              |
 | `[ISI-KAMPUS]` | footer (deskripsi tim)         | nama kampus                 |
+
+Email (`wasteheatmarine@gmail.com`) dan WhatsApp (`+62 811-1111-1111`) sudah diisi di topbar dan footer.
 
 Folder `assets/img/` juga masih kosong; logo saat ini berupa ikon SVG inline.
 
