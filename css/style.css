@@ -207,7 +207,7 @@ footer a:hover{color:#fff}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 /* ============ 11b. TEKS RATA KANAN-KIRI (justify) ============ */
-.section-head p,.hero p.lead,.why-card p,.product .desc,.output,.stepcard p,.policy p,.faq-item .ans p,.brief-aside > p,.tracker p.muted,footer .foot-grid > div:first-child p,.form-head p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+.section-head p,.hero p.lead,.why-card p,.product .desc,.output,.policy p,.faq-item .ans p,.brief-aside > p,.tracker p.muted,footer .foot-grid > div:first-child p,.form-head p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 /* ============ 12. RESPONSIVE ============ */
 /* Laptop kecil (≤1200px): rapatkan navbar agar logo, menu, dan tombol muat satu baris */
 @media (max-width:1200px){
