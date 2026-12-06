@@ -99,7 +99,7 @@
     console.log("Brief (siap dikirim ke backend):", data);
 
     const ticket = "WHM-" + Date.now().toString(36).toUpperCase().slice(-6);
-    $$(".field, .consent", form).forEach(el => el.style.display = "none");
+    $(".form-body", form).style.display = "none";
     $("#ticketNo").textContent = "No. tiket: " + ticket;
     $("#formSuccess").style.display = "block";
   });

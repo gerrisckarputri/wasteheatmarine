@@ -23,11 +23,8 @@
 <!-- ===== NAVBAR ===== -->
 <nav class="nav" id="nav">
   <div class="container">
-    <a href="#home" class="logo">
-      <span class="logo-mark">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#27374d" stroke-width="2.4" stroke-linecap="round"><path d="M7 14c0-3 3-4 3-7M12 14c0-3 3-4 3-7M17 14c0-3 3-4 3-7"/><path d="M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0"/></svg>
-      </span>
-      WasteHeat Marine
+    <a href="#home" class="logo logo-img">
+      <img src="assets/img/logo-wasteheat-marine.png" alt="WasteHeat Marine" width="500" height="150">
     </a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#home" class="active">Beranda</a></li>
@@ -46,38 +43,12 @@
 <header class="hero" id="home">
   <div class="container">
     <div class="reveal">
-      <span class="eyebrow">Waste heat first</span>
       <h1>Mengoptimalkan Energi, Mendorong <em>Efisiensi Kapal</em></h1>
       <p class="lead">WasteHeat Marine membantu pemilik dan operator kapal mengidentifikasi potensi pemanfaatan panas buang serta merancang strategi efisiensi energi melalui layanan konsultansi teknis berbasis data.</p>
       <div class="hero-cta">
         <a href="#brief" class="btn btn-heat">Konsultasikan Proyek Anda →</a>
         <a href="#layanan" class="btn btn-ghost">Layanan Kami</a>
       </div>
-    </div>
-    <div class="hero-visual reveal">
-      <svg viewBox="0 0 480 360" aria-hidden="true">
-        <defs>
-          <linearGradient id="g-heat" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e0a200"/><stop offset=".5" stop-color="#ffbb01"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></linearGradient>
-          <linearGradient id="g-hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2328a8"/><stop offset="1" stop-color="#1e2387"/></linearGradient>
-        </defs>
-        <circle cx="300" cy="150" r="130" fill="#ffffff" opacity=".08"/>
-        <!-- heat plumes -->
-        <path class="wave" d="M300 120 c-14 -22 14 -34 0 -56 c-14 -22 14 -34 0 -56" stroke="url(#g-heat)" stroke-width="10" fill="none" stroke-linecap="round"/>
-        <path class="wave" d="M322 124 c-12 -20 12 -30 0 -50 c-12 -20 12 -30 0 -50" stroke="url(#g-heat)" stroke-width="7" fill="none" stroke-linecap="round"/>
-        <path class="wave" d="M280 126 c-10 -18 10 -26 0 -44 c-10 -18 10 -26 0 -44" stroke="url(#g-heat)" stroke-width="6" fill="none" stroke-linecap="round"/>
-        <!-- ship -->
-        <rect x="282" y="128" width="40" height="70" rx="5" fill="#2a878c"/>
-        <rect x="282" y="140" width="40" height="8" fill="#ffbb01"/>
-        <rect x="170" y="168" width="170" height="40" rx="6" fill="#d9e3ec"/>
-        <g fill="#2328a8" opacity=".7"><rect x="186" y="180" width="16" height="12" rx="2"/><rect x="210" y="180" width="16" height="12" rx="2"/><rect x="234" y="180" width="16" height="12" rx="2"/></g>
-        <path d="M70 206 H430 L392 262 H112 Z" fill="url(#g-hull)"/>
-        <rect x="70" y="206" width="360" height="6" fill="#ffbb01" opacity=".9"/>
-        <!-- sea -->
-        <g class="sea" fill="none" stroke="#9ea3f5" stroke-width="3" stroke-linecap="round" opacity=".7">
-          <path d="M0 280 q30 -12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>
-          <path d="M-30 306 q30 -12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" opacity=".5"/>
-        </g>
-      </svg>
     </div>
   </div>
 </header>
@@ -109,57 +80,38 @@
 <section class="products" id="layanan">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">Tiga produk berurutan</span>
-      <h2>Temukan, putuskan, lalu buktikan.</h2>
-      <p>Setiap produk punya bagian efisiensi energi umum dan bagian <i>waste heat</i>. Temuan produk 1 menjadi bahan produk 2, dan rencana produk 2 dipantau di produk 3.</p>
+      <span class="eyebrow">Layanan Kami</span>
+      <h2>Dari Identifikasi Potensi hingga Evaluasi Kinerja</h2>
+      <p>Tiga layanan yang saling terintegrasi untuk membantu pemilik dan operator kapal mengidentifikasi potensi panas buang, menentukan prioritas penghematan energi, serta memantau kinerja operasional.</p>
     </div>
 
-    <div class="journey reveal" id="journey">
-      <button class="active" data-step="all">Semua</button>
-      <button data-step="1">1 · Temukan</button>
-      <button data-step="2">2 · Putuskan</button>
-      <button data-step="3">3 · Buktikan</button>
-    </div>
-
+    <!-- Foto layanan belum ada: .product-media berisi ikon. Bila foto sudah di assets/img/services/,
+         ganti isi .product-media dengan <img src="assets/img/services/NAMA.jpg" alt="..."> -->
     <div class="product-grid">
       <article class="product reveal" data-step="1">
-        <span class="step">01</span>
-        <span class="verb">Temukan</span>
+        <div class="product-media" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2"/><path d="M11 8c.6 1.2 2 1.8 2 3.3a2 2 0 0 1-4 0c0-.8.4-1.3.8-1.8"/></svg></div>
+        <span class="step-label">01 — Assessment</span>
         <h3>Waste Heat &amp; Energy Check-Up</h3>
-        <p class="q">"Apakah ada potensi panas buang yang layak dilirik?"</p>
-        <div class="split">
-          <div class="gen"><small>Bagian umum</small>Gambaran konsumsi BBM dan pola operasi kapal</div>
-          <div class="wh"><small>Bagian waste heat</small>Estimasi kasar potensi panas buang dan label kapal: layak, marginal, atau kurang layak dikaji lanjut</div>
-        </div>
-        <div class="output">Output: <b>Laporan temuan awal</b></div>
+        <p class="desc">Identifikasi awal konsumsi energi, pola operasional, dan potensi panas buang kapal.</p>
+        <div class="output"><small>Output</small>Laporan temuan awal dan indikasi potensi pemanfaatan panas buang.</div>
       </article>
 
       <article class="product reveal" data-step="2">
-        <span class="step">02</span>
-        <span class="verb">Putuskan</span>
+        <div class="product-media" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3"/><path d="m9 12 2 2 4-4M9 17h6"/></svg></div>
+        <span class="step-label">02 — Planning</span>
         <h3>Waste Heat Action Plan &amp; Expert Matching</h3>
-        <p class="q">"Apa yang dikerjakan lebih dulu, dan siapa yang tepat mengerjakannya?"</p>
-        <div class="split">
-          <div class="gen"><small>Bagian umum</small>Rekomendasi penghematan energi yang mudah dijalankan</div>
-          <div class="wh"><small>Bagian waste heat</small>Untuk kapal berlabel layak: rekomendasi kajian kelayakan pemanfaatan panas buang, dicocokkan dengan konsultan atau vendor yang kompeten</div>
-        </div>
-        <div class="output">Output: <b>Rencana tindakan berprioritas + rekomendasi mitra pelaksana</b></div>
+        <p class="desc">Penyusunan prioritas penghematan energi dan rekomendasi mitra teknis sesuai kebutuhan kapal.</p>
+        <div class="output"><small>Output</small>Rencana tindakan dan rekomendasi mitra pelaksana.</div>
       </article>
 
       <article class="product reveal" data-step="3">
-        <span class="step">03</span>
-        <span class="verb">Buktikan</span>
+        <div class="product-media" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m6 13 3-3 3 2 4-5 2 2"/></svg></div>
+        <span class="step-label">03 — Monitoring</span>
         <h3>Energy &amp; Waste Heat Performance Monitoring</h3>
-        <p class="q">"Apakah hasilnya terlihat dari data bulan ke bulan?"</p>
-        <div class="split">
-          <div class="gen"><small>Bagian umum</small>Tren konsumsi BBM dan efisiensi</div>
-          <div class="wh"><small>Bagian waste heat</small>Indikator panas buang (misalnya suhu gas buang dan beban mesin), dibandingkan sebelum dan sesudah tindakan</div>
-        </div>
-        <div class="output">Output: <b>Laporan bulanan</b></div>
+        <p class="desc">Pemantauan konsumsi bahan bakar, indikator panas buang, dan perubahan kinerja energi.</p>
+        <div class="output"><small>Output</small>Laporan evaluasi kinerja energi secara berkala.</div>
       </article>
     </div>
-
-    <p class="disclaimer reveal">Catatan: estimasi potensi panas buang pada Check-Up bersifat indikatif dan bukan perhitungan desain. Analisis teknis dikerjakan oleh konsultan mitra.</p>
   </div>
 </section>
 
@@ -167,9 +119,9 @@
 <section class="process" id="cara-kerja">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">Alur order</span>
+      <span class="eyebrow">Alur Konsultansi</span>
       <h2>Satu order, tiga fase.</h2>
-      <p>Anda berinteraksi dengan kami lewat website. Kami berkoordinasi dengan konsultan lewat email, jadi Anda tidak perlu mengurus konsultan sendiri.</p>
+      <p>Sampaikan kebutuhan kapal Anda, dan kami akan mengoordinasikan proses konsultansi dengan tenaga ahli yang sesuai, mulai dari pengajuan hingga penyerahan laporan.</p>
     </div>
 
     <div class="phase-tabs" role="tablist">
@@ -179,28 +131,29 @@
     </div>
 
     <div class="phase active" id="phase-a">
-      <div class="stepcard"><div class="n">1</div><h4>Isi brief umum</h4><p>Jenis dan jumlah kapal, jenis mesin, tujuan, dan data yang tersedia.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">2</div><h4>Kami cek brief</h4><p>Kami klarifikasi bila perlu, lalu menentukan produk yang sesuai.</p><span class="tag">Internal</span></div>
-      <div class="stepcard"><div class="n">3</div><h4>Estimasi dari konsultan</h4><p>Konsultan mitra mengestimasi lingkup, waktu, dan biaya.</p><span class="tag">Email</span></div>
-      <div class="stepcard"><div class="n">4</div><h4>Penawaran untuk Anda</h4><p>Berisi lingkup, asumsi, masa berlaku, dan ketentuan biaya tambahan.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">5</div><h4>Terima atau tolak</h4><p>Bila setuju, unggah bukti uang muka dan order resmi berjalan.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">1</div><h4>Pengajuan Konsultasi</h4><p>Sampaikan informasi awal mengenai jenis dan jumlah kapal, spesifikasi mesin, kebutuhan konsultansi, serta ketersediaan data.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">2</div><h4>Peninjauan Kebutuhan</h4><p>Kami meninjau informasi yang Anda sampaikan, melakukan klarifikasi apabila diperlukan, dan menentukan layanan yang sesuai.</p><span class="tag">Internal</span></div>
+      <div class="stepcard"><div class="n">3</div><h4>Estimasi Layanan</h4><p>Konsultan mitra menyusun estimasi lingkup pekerjaan, waktu pelaksanaan, dan biaya berdasarkan kebutuhan Anda.</p><span class="tag">Email</span></div>
+      <div class="stepcard"><div class="n">4</div><h4>Penyampaian Penawaran</h4><p>Anda menerima penawaran yang mencakup lingkup pekerjaan, asumsi, estimasi biaya, masa berlaku, dan ketentuan layanan.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">5</div><h4>Persetujuan Penawaran</h4><p>Tinjau penawaran yang diberikan. Apabila disetujui, lakukan pembayaran uang muka untuk memulai proses konsultansi.</p><span class="tag">Website</span></div>
     </div>
 
     <div class="phase" id="phase-b">
-      <div class="stepcard"><div class="n">6</div><h4>Kirim data lengkap</h4><p>Spesifikasi mesin, log BBM, data operasi, dan suhu gas buang bila ada.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">7</div><h4>Cek kelengkapan</h4><p>Kami periksa dengan checklist dan meminta data tambahan bila kurang.</p><span class="tag">Internal</span></div>
-      <div class="stepcard"><div class="n">8</div><h4>Analisis konsultan</h4><p>Konsultan menganalisis. Pertanyaan teknis kami teruskan ke Anda.</p><span class="tag">Email</span></div>
-      <div class="stepcard"><div class="n">9</div><h4>Review mutu</h4><p>Kami cek kelengkapan, konsistensi, dan bahasa laporan.</p><span class="tag">Internal</span></div>
+      <div class="stepcard"><div class="n">6</div><h4>Pengumpulan Data</h4><p>Lengkapi data teknis dan operasional kapal, termasuk spesifikasi mesin, catatan konsumsi bahan bakar, dan data suhu gas buang apabila tersedia.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">7</div><h4>Pemeriksaan Kelengkapan Data</h4><p>Kami memeriksa kelengkapan data dan menginformasikan kebutuhan data tambahan sebelum proses analisis dimulai.</p><span class="tag">Internal</span></div>
+      <div class="stepcard"><div class="n">8</div><h4>Pelaksanaan Kajian Teknis</h4><p>Konsultan mitra melakukan analisis sesuai lingkup pekerjaan yang disepakati. Kami mengoordinasikan kebutuhan informasi selama proses kajian.</p><span class="tag">Email</span></div>
+      <div class="stepcard"><div class="n">9</div><h4>Peninjauan Laporan</h4><p>Kami meninjau kelengkapan, konsistensi, dan kejelasan penyajian laporan sebelum hasil kajian disampaikan kepada Anda.</p><span class="tag">Internal</span></div>
     </div>
 
     <div class="phase" id="phase-c">
-      <div class="stepcard"><div class="n">10</div><h4>Laporan final</h4><p>Unduh laporan PDF di website, lalu tanya jawab lewat video call.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">11</div><h4>Pelunasan</h4><p>Unggah bukti pelunasan, dan status order menjadi Selesai.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">10</div><h4>Penyerahan Laporan Akhir</h4><p>Akses dan unduh laporan akhir melalui website. Sesi diskusi secara daring disediakan untuk membahas hasil kajian dan rekomendasi.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">11</div><h4>Penyelesaian Pembayaran</h4><p>Lakukan pelunasan sesuai kesepakatan layanan dan unggah bukti pembayaran untuk menyelesaikan proses konsultansi.</p><span class="tag">Website</span></div>
     </div>
 
+    <h3 class="policy-title reveal">Informasi Tambahan</h3>
     <div class="policy">
-      <div class="reveal"><h4>Biaya tambahan</h4><p>Berlaku bila data jauh lebih banyak atau rumit dari brief, jumlah kapal bertambah, atau ada permintaan di luar lingkup. Kami memberi tahu lebih dulu, dan pekerjaan tambahan baru dimulai setelah Anda setuju.</p></div>
-      <div class="reveal"><h4>Kerahasiaan data</h4><p>Data kapal Anda dibagikan ke konsultan lewat folder berakses terbatas, dengan ketentuan kerahasiaan dalam perjanjian.</p></div>
+      <div class="reveal"><h4>Transparansi Biaya</h4><p>Biaya tambahan dapat berlaku apabila terdapat perubahan lingkup pekerjaan, kompleksitas data, atau jumlah kapal. Setiap penyesuaian biaya akan diinformasikan dan memerlukan persetujuan Anda sebelum pekerjaan tambahan dimulai.</p></div>
+      <div class="reveal"><h4>Kerahasiaan Data</h4><p>Data teknis dan operasional kapal dikelola melalui sistem akses terbatas serta ketentuan kerahasiaan yang tercantum dalam perjanjian layanan.</p></div>
     </div>
   </div>
 </section>
@@ -210,7 +163,7 @@
   <div class="container tracker-box">
     <div class="reveal">
       <span class="eyebrow">Transparan</span>
-      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.7rem 0 .8rem">Pantau status order Anda.</h2>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.7rem 0 .8rem">Pantau Status Order Anda</h2>
       <p class="muted">Masukkan nomor tiket untuk melihat posisi order Anda. Untuk demo, coba <b>WHM-DEMO</b>.</p>
       <form class="track-form" id="trackForm">
         <input id="ticketInput" placeholder="Contoh: WHM-DEMO" aria-label="Nomor tiket">
@@ -219,7 +172,6 @@
       <p class="muted" id="trackMsg" style="margin-top:.8rem;font-size:.88rem"></p>
     </div>
     <div class="reveal">
-      <span class="demo-badge">Prototipe tampilan, belum terhubung ke database</span>
       <ol class="timeline" id="timeline"></ol>
     </div>
   </div>
@@ -230,46 +182,71 @@
   <div class="container brief-wrap">
     <div class="brief-aside reveal">
       <span class="eyebrow">Mulai konsultasi</span>
-      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.7rem 0 .8rem">Ceritakan kebutuhan kapal Anda.</h2>
-      <p class="muted">Isi brief singkat ini. Kami akan meninjau dan mengirim penawaran lewat email.</p>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.7rem 0 .8rem">Konsultasikan Kebutuhan Kapal Anda</h2>
+      <p class="muted">Sampaikan informasi awal mengenai kapal dan kebutuhan operasional Anda. Kami akan meninjau informasi tersebut untuk menyusun penawaran layanan yang sesuai.</p>
       <ul>
-        <li>Tidak perlu data lengkap di tahap ini</li>
-        <li>Penawaran memuat lingkup dan asumsi yang jelas</li>
-        <li>Tidak ada biaya sampai Anda menyetujui penawaran</li>
+        <li>Pengajuan awal dengan informasi dasar kapal</li>
+        <li>Lingkup pekerjaan dan biaya yang transparan</li>
+        <li>Pengerjaan dimulai setelah persetujuan penawaran</li>
       </ul>
     </div>
 
-    <form class="brief-form reveal" id="briefForm" novalidate>
-      <div class="field"><label for="nama">Nama *</label><input id="nama" name="nama" required><span class="err">Nama wajib diisi</span></div>
-      <div class="field"><label for="perusahaan">Perusahaan / operator *</label><input id="perusahaan" name="perusahaan" required><span class="err">Perusahaan wajib diisi</span></div>
-      <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required><span class="err">Masukkan email yang valid</span></div>
-      <div class="field"><label for="wa">WhatsApp</label><input id="wa" name="wa" type="tel" placeholder="08xxxxxxxxxx"></div>
-      <div class="field"><label for="kapal">Jenis kapal *</label>
-        <select id="kapal" name="kapal" required>
-          <option value="">Pilih jenis kapal</option>
-          <option>Kapal kargo / bulk carrier</option><option>Kapal tanker</option><option>Kapal penumpang / ferry</option>
-          <option>Kapal tunda (tug) / tongkang</option><option>Kapal ikan</option><option>Lainnya</option>
-        </select><span class="err">Pilih jenis kapal</span></div>
-      <div class="field"><label for="jumlah">Jumlah kapal *</label><input id="jumlah" name="jumlah" type="number" min="1" required><span class="err">Isi jumlah kapal (minimal 1)</span></div>
-      <div class="field full"><label for="mesin">Jenis / merek mesin utama</label><input id="mesin" name="mesin" placeholder="Misalnya: diesel 4-tak, merek, daya (bila tahu)"></div>
-      <div class="field full"><label for="tujuan">Tujuan utama *</label>
-        <select id="tujuan" name="tujuan" required>
-          <option value="">Pilih tujuan</option>
-          <option>Ingin tahu potensi panas buang</option><option>Ingin menghemat BBM</option>
-          <option>Ingin memantau performa setelah perbaikan</option><option>Belum tahu, ingin diskusi</option>
-        </select><span class="err">Pilih tujuan</span></div>
-      <div class="field full"><label>Data yang tersedia</label>
-        <div class="checks">
-          <label><input type="checkbox" name="data" value="Log BBM">Log BBM</label>
-          <label><input type="checkbox" name="data" value="Spesifikasi mesin">Spesifikasi mesin</label>
-          <label><input type="checkbox" name="data" value="Data operasi">Data operasi</label>
-          <label><input type="checkbox" name="data" value="Suhu gas buang">Suhu gas buang</label>
-          <label><input type="checkbox" name="data" value="Belum ada">Belum ada</label>
+    <form class="brief-form reveal" id="briefForm" novalidate aria-labelledby="formTitle">
+      <div class="form-body">
+        <div class="form-head">
+          <h3 id="formTitle">Formulir Pengajuan Konsultasi</h3>
+          <p>Lengkapi informasi berikut agar kami dapat memahami kebutuhan konsultansi Anda.</p>
         </div>
+
+        <fieldset class="form-group">
+          <legend>Informasi Klien</legend>
+          <div class="field"><label for="nama">Nama lengkap *</label><input id="nama" name="nama" autocomplete="name" placeholder="Masukkan nama lengkap" required><span class="err">Nama wajib diisi</span></div>
+          <div class="field"><label for="perusahaan">Nama perusahaan *</label><input id="perusahaan" name="perusahaan" autocomplete="organization" placeholder="Nama perusahaan atau operator" required><span class="err">Nama perusahaan wajib diisi</span></div>
+          <div class="field"><label for="email">Alamat email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nama@perusahaan.com" required><span class="err">Masukkan email yang valid</span></div>
+          <div class="field"><label for="wa">Nomor telepon / WhatsApp</label><input id="wa" name="wa" type="tel" autocomplete="tel" placeholder="+62"></div>
+        </fieldset>
+
+        <fieldset class="form-group">
+          <legend>Informasi Kapal</legend>
+          <div class="field"><label for="kapal">Jenis kapal *</label>
+            <select id="kapal" name="kapal" required>
+              <option value="">Pilih jenis kapal</option>
+              <option>Kapal kargo / bulk carrier</option><option>Kapal tanker</option><option>Kapal penumpang / ferry</option>
+              <option>Kapal tunda (tug) / tongkang</option><option>Kapal ikan</option><option>Lainnya</option>
+            </select><span class="err">Pilih jenis kapal</span></div>
+          <div class="field"><label for="jumlah">Jumlah kapal *</label><input id="jumlah" name="jumlah" type="number" min="1" inputmode="numeric" placeholder="Jumlah unit" required><span class="err">Isi jumlah kapal (minimal 1)</span></div>
+          <div class="field full"><label for="mesin">Spesifikasi mesin utama (opsional)</label><input id="mesin" name="mesin" placeholder="Merek, model, jenis mesin, dan daya mesin"></div>
+        </fieldset>
+
+        <fieldset class="form-group">
+          <legend>Kebutuhan Konsultansi</legend>
+          <div class="field full"><label for="jenisLayanan">Layanan yang dibutuhkan *</label>
+            <select id="jenisLayanan" name="layanan" required>
+              <option value="">Pilih layanan konsultansi</option>
+              <option>Waste Heat &amp; Energy Check-Up</option>
+              <option>Waste Heat Action Plan &amp; Expert Matching</option>
+              <option>Energy &amp; Waste Heat Performance Monitoring</option>
+              <option>Belum yakin, ingin berdiskusi</option>
+            </select><span class="err">Pilih layanan yang dibutuhkan</span></div>
+          <div class="field full" role="group" aria-labelledby="dataLabel" aria-describedby="dataHint">
+            <span class="label" id="dataLabel">Ketersediaan data pendukung</span>
+            <span class="hint" id="dataHint">Pilih seluruh data yang tersedia saat ini.</span>
+            <div class="checks">
+              <label><input type="checkbox" name="data" value="Catatan konsumsi bahan bakar">Catatan konsumsi bahan bakar</label>
+              <label><input type="checkbox" name="data" value="Spesifikasi teknis mesin">Spesifikasi teknis mesin</label>
+              <label><input type="checkbox" name="data" value="Data operasional kapal">Data operasional kapal</label>
+              <label><input type="checkbox" name="data" value="Data suhu gas buang">Data suhu gas buang</label>
+              <label><input type="checkbox" name="data" value="Data beban mesin">Data beban mesin</label>
+              <label><input type="checkbox" name="data" value="Belum memiliki data pendukung">Belum memiliki data pendukung</label>
+            </div>
+          </div>
+          <div class="field full"><label for="catatan">Informasi tambahan (opsional)</label><textarea id="catatan" name="catatan" rows="3" placeholder="Jelaskan kendala operasional, kebutuhan efisiensi energi, atau informasi lain yang relevan."></textarea></div>
+        </fieldset>
+
+        <label class="consent"><input type="checkbox" id="consent">Saya menyetujui penggunaan informasi yang diberikan untuk keperluan peninjauan kebutuhan dan penyusunan penawaran layanan.</label>
+        <button class="btn btn-heat form-submit" type="submit">Ajukan Konsultasi →</button>
+        <p class="form-note">* Informasi wajib diisi.</p>
       </div>
-      <div class="field full"><label for="catatan">Catatan</label><textarea id="catatan" name="catatan" rows="3" placeholder="Masalah yang dirasakan, rute operasi, atau pertanyaan"></textarea></div>
-      <label class="consent"><input type="checkbox" id="consent">Saya setuju data ini digunakan untuk menyusun penawaran.</label>
-      <div class="field full" style="margin-top:.4rem"><button class="btn btn-heat" type="submit" style="justify-content:center">Kirim Brief →</button></div>
 
       <div class="form-success" id="formSuccess">
         <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2a878c" stroke-width="2" style="margin:auto"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
@@ -284,49 +261,47 @@
 <!-- ===== FAQ ===== -->
 <section class="faq" id="faq">
   <div class="container">
-    <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Pertanyaan yang sering muncul</h2></div>
+    <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Pertanyaan yang Sering Muncul</h2></div>
     <div class="faq-list">
-      <div class="faq-item reveal"><button>Apa bedanya WasteHeat Marine dengan konsultan energi biasa?</button><div class="ans"><p>Kami memulai dari potensi panas buang, bukan dari efisiensi energi secara umum. Bagian waste heat ada di setiap produk.</p></div></div>
-      <div class="faq-item reveal"><button>Siapa yang mengerjakan analisis teknis?</button><div class="ans"><p>Analisis teknis dikerjakan konsultan mitra. Kami mengelola kebutuhan Anda, data, komunikasi, jadwal, dan mutu laporan.</p></div></div>
+      <div class="faq-item reveal"><button>Apa bedanya WasteHeat Marine dengan konsultan energi biasa?</button><div class="ans"><p>WasteHeat Marine berfokus pada potensi pemanfaatan panas buang sebagai bagian dari strategi efisiensi energi kapal. Layanan kami mencakup identifikasi potensi energi, penyusunan rencana tindakan, serta pemantauan kinerja energi secara berkala dengan melibatkan konsultan teknis sesuai kebutuhan kapal Anda.</p></div></div>
+      <div class="faq-item reveal"><button>Siapa yang mengerjakan analisis teknis?</button><div class="ans"><p>Analisis teknis dilakukan oleh konsultan mitra dengan keahlian yang sesuai dengan kebutuhan kapal Anda. WasteHeat Marine mengoordinasikan seluruh proses konsultansi, mulai dari komunikasi, penjadwalan, hingga peninjauan kelengkapan dan konsistensi laporan.</p></div></div>
       <div class="faq-item reveal"><button>Apakah kapal kecil juga bisa?</button><div class="ans"><p>Bisa diajukan. Potensi panas buang di kapal kecil bisa terlalu kecil, dan Check-Up justru membantu menyaring apakah kapal Anda layak dikaji lebih lanjut.</p></div></div>
-      <div class="faq-item reveal"><button>Bagaimana kalau data kami belum lengkap?</button><div class="ans"><p>Tidak masalah di tahap brief. Kami akan memberi checklist data yang dibutuhkan setelah penawaran disetujui.</p></div></div>
-      <div class="faq-item reveal"><button>Apakah ada biaya tambahan?</button><div class="ans"><p>Hanya bila lingkup berubah dari penawaran awal, dan selalu dengan persetujuan Anda lebih dulu.</p></div></div>
+      <div class="faq-item reveal"><button>Bagaimana kalau data kami belum lengkap?</button><div class="ans"><p>Anda tetap dapat mengajukan konsultasi dengan informasi yang tersedia. Setelah penawaran disetujui, kami akan memberikan daftar kebutuhan data sesuai dengan lingkup kajian teknis.</p></div></div>
+      <div class="faq-item reveal"><button>Apakah ada biaya tambahan?</button><div class="ans"><p>Biaya tambahan dapat berlaku apabila terdapat perubahan lingkup pekerjaan, peningkatan kompleksitas data, atau penambahan jumlah kapal. Setiap penyesuaian biaya akan diinformasikan terlebih dahulu dan memerlukan persetujuan Anda sebelum pekerjaan tambahan dimulai.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- ===== TIM ===== -->
-<!-- Foto belum ada: avatar inisial. Bila foto sudah di assets/img/team/, ganti div.avatar dengan
-     <img class="avatar" src="assets/img/team/NAMA-FILE.jpg" alt="Foto NAMA" width="240" height="240"> -->
 <section class="team" id="tim">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Tim kami</span>
-      <h2>Kelompok 5 di balik WasteHeat Marine</h2>
+      <h2>Mari Berkenalan dengan Tim WasteHeat Marine</h2>
     </div>
     <ul class="team-grid">
       <li class="member reveal">
-        <div class="avatar" role="img" aria-label="Foto Ali Ammar belum tersedia">AA</div>
+        <img class="avatar" src="assets/img/team/ali-ammar.jpg" alt="Foto Ali Ammar" width="480" height="600" loading="lazy">
         <h3>Ali Ammar</h3>
         <p>CEO</p>
       </li>
       <li class="member reveal">
-        <div class="avatar" role="img" aria-label="Foto Gerriscka Rivandani Putri belum tersedia">GR</div>
+        <img class="avatar" src="assets/img/team/gerriscka-rivandani-putri.jpg" alt="Foto Gerriscka Rivandani Putri" width="480" height="600" loading="lazy">
         <h3>Gerriscka Rivandani Putri</h3>
         <p>COO</p>
       </li>
       <li class="member reveal">
-        <div class="avatar" role="img" aria-label="Foto Winda Widyani belum tersedia">WW</div>
+        <img class="avatar" src="assets/img/team/winda-widyani.jpg" alt="Foto Winda Widyani" width="480" height="600" loading="lazy">
         <h3>Winda Widyani</h3>
         <p>CMO</p>
       </li>
       <li class="member reveal">
-        <div class="avatar" role="img" aria-label="Foto Naufal Rizaldi Guntarto belum tersedia">NR</div>
+        <img class="avatar" src="assets/img/team/naufal-rizaldi-guntarto.jpg" alt="Foto Naufal Rizaldi Guntarto" width="480" height="600" loading="lazy">
         <h3>Naufal Rizaldi Guntarto</h3>
         <p>CTO</p>
       </li>
       <li class="member reveal">
-        <div class="avatar" role="img" aria-label="Foto Firdaniar Nur Aysha A belum tersedia">FN</div>
+        <img class="avatar" src="assets/img/team/firdaniar-nur-aysha.jpg" alt="Foto Firdaniar Nur Aysha A" width="480" height="600" loading="lazy">
         <h3>Firdaniar Nur Aysha A</h3>
         <p>CFO</p>
       </li>
@@ -347,11 +322,11 @@
   <div class="container">
     <div class="foot-grid">
       <div>
-        <a href="#home" class="logo" style="margin-bottom:1rem">WasteHeat Marine</a>
-        <p>Tim mahasiswa [ISI-KAMPUS] yang menghubungkan pemilik kapal dengan konsultan teknis untuk pemanfaatan panas buang dan efisiensi energi.</p>
+        <a href="#home" class="logo logo-img" style="margin-bottom:1rem"><img src="assets/img/logo-wasteheat-marine.png" alt="WasteHeat Marine" width="500" height="150" loading="lazy"></a>
+        <p>WasteHeat Marine merupakan produk tugas milik Kelompok 5 dari Kelas KBT 25 yang menghubungkan pemilik kapal dengan konsultan teknis untuk pemanfaatan panas buang dan efisiensi energi.</p>
       </div>
       <div><h4>Layanan</h4><ul><li><a href="#layanan">Check-Up</a></li><li><a href="#layanan">Action Plan &amp; Expert Matching</a></li><li><a href="#layanan">Performance Monitoring</a></li></ul></div>
-      <div><h4>Kontak</h4><ul><li>Email: wasteheatmarine@gmail.com</li><li>WhatsApp: +62 811-1111-1111</li><li>Instagram: [ISI-IG]</li></ul></div>
+      <div><h4>Kontak</h4><ul><li>Email: wasteheatmarine@gmail.com</li><li>WhatsApp: +62 811-1111-1111</li><li>Instagram: @wasteheatmarine</li></ul></div>
     </div>
     <div class="foot-bottom"><span>© <span id="year"></span> WasteHeat Marine</span><span>Prototipe untuk Demo Day</span></div>
   </div>
