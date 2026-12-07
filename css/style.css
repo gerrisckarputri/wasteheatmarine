@@ -117,7 +117,7 @@ footer .logo-img img{height:48px}
 .tag{display:inline-block;margin-top:.8rem;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;background:var(--teal-text);color:#fff}
 .policy-title{font-size:1.15rem;margin:2.8rem 0 1rem;color:#fff}
 .policy{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.policy div{border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.3rem 1.4rem}
+.policy div{border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.3rem 1.4rem;word-spacing:1pt}
 .policy h4{font-size:1rem;margin-bottom:.4rem;color:var(--heat-1)}
 .policy p{font-size:.9rem;color:#d3d5fc}
 
