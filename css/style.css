@@ -9,6 +9,7 @@
   --blue-soft:#4950ee;  /* highlight biru */
   --teal:#2a878c;       /* label teal (Listrik Tambahan, dll.) */
   --teal-100:#e3f2f2;
+  --teal-text:#1f6f73;  /* teal lebih gelap khusus teks kecil, kontras >= 4.5:1 */
   --yellow:#ffbb01;     /* tag kuning (Marine Energy Solution) */
   --steel:#b9bdf8; --ink:#27374d; --muted:#5a6478; --paper:#f4f5fe; --white:#fff;
   --danger:#d93636;
@@ -26,7 +27,7 @@ a{color:inherit;text-decoration:none}
 img,svg{display:block;max-width:100%}
 .container{width:min(100% - 2.5rem,var(--container));margin-inline:auto}
 section{padding:96px 0}
-.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font:600 .78rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font:600 .78rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal-text)}
 .eyebrow::before{content:"";width:22px;height:2px;background:var(--heat)}
 .section-head{max-width:640px;margin-bottom:48px}
 .section-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.7rem 0 .8rem}
@@ -76,7 +77,7 @@ footer .logo-img img{height:48px}
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
 .why-card{background:#fff;border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow);border-top:3px solid transparent;border-image:var(--heat) 1;border-image-slice:1 0 0 0}
 .why-icon{width:46px;height:46px;border-radius:12px;background:var(--teal-100);display:grid;place-items:center;margin-bottom:1rem;color:var(--teal)}
-.why-card h3{font-size:1.12rem;margin-bottom:.45rem}
+.why-card h2{font-size:1.12rem;margin-bottom:.45rem}
 .why-card p{color:var(--muted);font-size:.94rem}
 
 /* ============ 5. PRODUK (pola services-area + filter tab) ============ */
@@ -91,7 +92,7 @@ footer .logo-img img{height:48px}
 .product-media{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:radial-gradient(400px 220px at 80% 0%,var(--blue-soft),transparent 70%),linear-gradient(160deg,var(--navy-700),var(--navy-900));color:var(--yellow);display:grid;place-items:center;margin-bottom:1.2rem}
 .product-media svg{width:30%;height:auto}
 .product-media img{width:100%;height:100%;object-fit:cover}
-.product .step-label{display:block;font:600 .78rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin:0 .3rem .5rem}
+.product .step-label{display:block;font:600 .78rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--teal-text);margin:0 .3rem .5rem}
 .product h3{font-size:1.15rem;margin:0 .3rem .6rem}
 .product .desc{color:var(--muted);font-size:.95rem;margin:0 .3rem 1.2rem}
 .output{margin:auto .3rem 0;padding-top:1rem;border-top:1px solid #e3e9ef;font-size:.92rem}
@@ -111,9 +112,9 @@ footer .logo-img img{height:48px}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .stepcard{background:var(--navy-700);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.4rem}
 .stepcard .n{width:32px;height:32px;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font:700 .85rem var(--f-head);margin-bottom:.9rem}
-.stepcard h4{font-size:1rem;margin-bottom:.35rem}
+.stepcard h3{font-size:1rem;margin-bottom:.35rem}
 .stepcard p{font-size:.88rem;color:#d3d5fc}
-.tag{display:inline-block;margin-top:.8rem;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;background:var(--teal);color:#fff}
+.tag{display:inline-block;margin-top:.8rem;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;background:var(--teal-text);color:#fff}
 .policy-title{font-size:1.15rem;margin:2.8rem 0 1rem;color:#fff}
 .policy{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .policy div{border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.3rem 1.4rem}
@@ -185,7 +186,7 @@ form.brief-form{background:var(--paper);border-radius:20px;padding:2rem}
 .member{background:#fff;border-radius:var(--radius);padding:1.2rem 1.2rem 1.4rem;box-shadow:var(--shadow);text-align:center}
 .member .avatar{width:100%;aspect-ratio:4/5;height:auto;border-radius:12px;object-fit:cover;background:var(--navy-100);margin-bottom:1rem}
 .member h3{font-size:1rem;margin-bottom:.35rem}
-.member p{font:600 .75rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.member p{font:600 .75rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--teal-text)}
 
 /* ============ 10. CTA + FOOTER (pola call-us + footer BMT) ============ */
 .cta{background:var(--yellow);color:var(--ink);padding:64px 0}
@@ -194,7 +195,7 @@ form.brief-form{background:var(--paper);border-radius:20px;padding:2rem}
 .cta .btn{background:var(--navy-700);color:#fff}
 footer{background:var(--navy-900);color:#c3c6fa;padding:64px 0 28px;font-size:.9rem}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:40px}
-footer h4{color:#fff;font-size:.95rem;margin-bottom:1rem}
+footer h2{color:#fff;font-size:.95rem;margin-bottom:1rem}
 footer ul{list-style:none;display:grid;gap:.55rem}
 footer a:hover{color:#fff}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.8rem}

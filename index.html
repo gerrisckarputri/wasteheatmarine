@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WasteHeat Marine | Temukan Potensi Panas Buang Kapal Anda</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta name="description" content="WasteHeat Marine menghubungkan pemilik kapal dengan konsultan teknis untuk menemukan, merencanakan, dan memantau pemanfaatan panas buang.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero-background.jpg" fetchpriority="high">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
@@ -39,8 +43,10 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- ===== HERO ===== -->
-<header class="hero" id="home">
+<section class="hero" id="home">
   <div class="container">
     <div class="reveal">
       <h1>Mengoptimalkan Energi, Mendorong <em>Efisiensi Kapal</em></h1>
@@ -51,26 +57,26 @@
       </div>
     </div>
   </div>
-</header>
+</section>
 
 <!-- ===== WHY ===== -->
 <section class="why">
   <div class="container why-grid">
     <div class="why-card reveal">
-      <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 3 3 3 5"/></svg></div>
-      <h3>Optimalisasi Potensi Energi</h3>
+      <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 3 3 3 5"/></svg></div>
+      <h2>Optimalisasi Potensi Energi</h2>
       <p>Mengidentifikasi potensi panas buang dan peluang penghematan energi berdasarkan karakteristik operasional kapal.</p>
     </div>
     <div class="why-card reveal">
       <!-- ikon: jaringan terhubung (koordinasi terintegrasi) -->
       <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.8 7.2 6.2 15.8M13.2 7.2l4.6 8.6M7.5 18h9"/></svg></div>
-      <h3>Layanan Konsultansi Terintegrasi</h3>
+      <h2>Layanan Konsultansi Terintegrasi</h2>
       <p>Menghubungkan kebutuhan Anda dengan konsultan teknis yang relevan melalui layanan koordinasi terintegrasi.</p>
     </div>
     <div class="why-card reveal">
       <!-- ikon: grafik batang + tren (berbasis data) -->
       <div class="why-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M8 17v-4M12 17V9M16 17v-6"/><path d="m7 9 4-4 3 3 5-5"/></svg></div>
-      <h3>Solusi Berbasis Data</h3>
+      <h2>Solusi Berbasis Data</h2>
       <p>Mendukung strategi efisiensi energi melalui kajian teknis, rekomendasi terarah, dan evaluasi kinerja berkala.</p>
     </div>
   </div>
@@ -124,30 +130,30 @@
       <p>Sampaikan kebutuhan kapal Anda, dan kami akan mengoordinasikan proses konsultansi dengan tenaga ahli yang sesuai, mulai dari pengajuan hingga penyerahan laporan.</p>
     </div>
 
-    <div class="phase-tabs" role="tablist">
-      <button class="active" data-phase="a"><span>Fase A</span>Penawaran</button>
-      <button data-phase="b"><span>Fase B</span>Pengerjaan</button>
-      <button data-phase="c"><span>Fase C</span>Penutupan</button>
+    <div class="phase-tabs" role="tablist" aria-label="Fase alur konsultasi">
+      <button class="active" data-phase="a" role="tab" id="tab-a" aria-selected="true" aria-controls="phase-a"><span>Fase A</span>Penawaran</button>
+      <button data-phase="b" role="tab" id="tab-b" aria-selected="false" aria-controls="phase-b" tabindex="-1"><span>Fase B</span>Pengerjaan</button>
+      <button data-phase="c" role="tab" id="tab-c" aria-selected="false" aria-controls="phase-c" tabindex="-1"><span>Fase C</span>Penutupan</button>
     </div>
 
-    <div class="phase active" id="phase-a">
-      <div class="stepcard"><div class="n">1</div><h4>Pengajuan Konsultasi</h4><p>Sampaikan informasi awal mengenai jenis dan jumlah kapal, spesifikasi mesin, kebutuhan konsultansi, serta ketersediaan data.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">2</div><h4>Peninjauan Kebutuhan</h4><p>Kami meninjau informasi yang Anda sampaikan, melakukan klarifikasi apabila diperlukan, dan menentukan layanan yang sesuai.</p><span class="tag">Internal</span></div>
-      <div class="stepcard"><div class="n">3</div><h4>Estimasi Layanan</h4><p>Konsultan mitra menyusun estimasi lingkup pekerjaan, waktu pelaksanaan, dan biaya berdasarkan kebutuhan Anda.</p><span class="tag">Email</span></div>
-      <div class="stepcard"><div class="n">4</div><h4>Penyampaian Penawaran</h4><p>Anda menerima penawaran yang mencakup lingkup pekerjaan, asumsi, estimasi biaya, masa berlaku, dan ketentuan layanan.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">5</div><h4>Persetujuan Penawaran</h4><p>Tinjau penawaran yang diberikan. Apabila disetujui, lakukan pembayaran uang muka untuk memulai proses konsultansi.</p><span class="tag">Website</span></div>
+    <div class="phase active" id="phase-a" role="tabpanel" aria-labelledby="tab-a">
+      <div class="stepcard"><div class="n">1</div><h3>Pengajuan Konsultasi</h3><p>Sampaikan informasi awal mengenai jenis dan jumlah kapal, spesifikasi mesin, kebutuhan konsultansi, serta ketersediaan data.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">2</div><h3>Peninjauan Kebutuhan</h3><p>Kami meninjau informasi yang Anda sampaikan, melakukan klarifikasi apabila diperlukan, dan menentukan layanan yang sesuai.</p><span class="tag">Internal</span></div>
+      <div class="stepcard"><div class="n">3</div><h3>Estimasi Layanan</h3><p>Konsultan mitra menyusun estimasi lingkup pekerjaan, waktu pelaksanaan, dan biaya berdasarkan kebutuhan Anda.</p><span class="tag">Email</span></div>
+      <div class="stepcard"><div class="n">4</div><h3>Penyampaian Penawaran</h3><p>Anda menerima penawaran yang mencakup lingkup pekerjaan, asumsi, estimasi biaya, masa berlaku, dan ketentuan layanan.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">5</div><h3>Persetujuan Penawaran</h3><p>Tinjau penawaran yang diberikan. Apabila disetujui, lakukan pembayaran uang muka untuk memulai proses konsultansi.</p><span class="tag">Website</span></div>
     </div>
 
-    <div class="phase" id="phase-b">
-      <div class="stepcard"><div class="n">6</div><h4>Pengumpulan Data</h4><p>Lengkapi data teknis dan operasional kapal, termasuk spesifikasi mesin, catatan konsumsi bahan bakar, dan data suhu gas buang apabila tersedia.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">7</div><h4>Pemeriksaan Kelengkapan Data</h4><p>Kami memeriksa kelengkapan data dan menginformasikan kebutuhan data tambahan sebelum proses analisis dimulai.</p><span class="tag">Internal</span></div>
-      <div class="stepcard"><div class="n">8</div><h4>Pelaksanaan Kajian Teknis</h4><p>Konsultan mitra melakukan analisis sesuai lingkup pekerjaan yang disepakati. Kami mengoordinasikan kebutuhan informasi selama proses kajian.</p><span class="tag">Email</span></div>
-      <div class="stepcard"><div class="n">9</div><h4>Peninjauan Laporan</h4><p>Kami meninjau kelengkapan, konsistensi, dan kejelasan penyajian laporan sebelum hasil kajian disampaikan kepada Anda.</p><span class="tag">Internal</span></div>
+    <div class="phase" id="phase-b" role="tabpanel" aria-labelledby="tab-b">
+      <div class="stepcard"><div class="n">6</div><h3>Pengumpulan Data</h3><p>Lengkapi data teknis dan operasional kapal, termasuk spesifikasi mesin, catatan konsumsi bahan bakar, dan data suhu gas buang apabila tersedia.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">7</div><h3>Pemeriksaan Kelengkapan Data</h3><p>Kami memeriksa kelengkapan data dan menginformasikan kebutuhan data tambahan sebelum proses analisis dimulai.</p><span class="tag">Internal</span></div>
+      <div class="stepcard"><div class="n">8</div><h3>Pelaksanaan Kajian Teknis</h3><p>Konsultan mitra melakukan analisis sesuai lingkup pekerjaan yang disepakati. Kami mengoordinasikan kebutuhan informasi selama proses kajian.</p><span class="tag">Email</span></div>
+      <div class="stepcard"><div class="n">9</div><h3>Peninjauan Laporan</h3><p>Kami meninjau kelengkapan, konsistensi, dan kejelasan penyajian laporan sebelum hasil kajian disampaikan kepada Anda.</p><span class="tag">Internal</span></div>
     </div>
 
-    <div class="phase" id="phase-c">
-      <div class="stepcard"><div class="n">10</div><h4>Penyerahan Laporan Akhir</h4><p>Akses dan unduh laporan akhir melalui website. Sesi diskusi secara daring disediakan untuk membahas hasil kajian dan rekomendasi.</p><span class="tag">Website</span></div>
-      <div class="stepcard"><div class="n">11</div><h4>Penyelesaian Pembayaran</h4><p>Lakukan pelunasan sesuai kesepakatan layanan dan unggah bukti pembayaran untuk menyelesaikan proses konsultansi.</p><span class="tag">Website</span></div>
+    <div class="phase" id="phase-c" role="tabpanel" aria-labelledby="tab-c">
+      <div class="stepcard"><div class="n">10</div><h3>Penyerahan Laporan Akhir</h3><p>Akses dan unduh laporan akhir melalui website. Sesi diskusi secara daring disediakan untuk membahas hasil kajian dan rekomendasi.</p><span class="tag">Website</span></div>
+      <div class="stepcard"><div class="n">11</div><h3>Penyelesaian Pembayaran</h3><p>Lakukan pelunasan sesuai kesepakatan layanan dan unggah bukti pembayaran untuk menyelesaikan proses konsultansi.</p><span class="tag">Website</span></div>
     </div>
 
     <h3 class="policy-title reveal">Informasi Tambahan</h3>
@@ -317,6 +323,8 @@
   </div>
 </div>
 
+</main>
+
 <!-- ===== FOOTER ===== -->
 <footer>
   <div class="container">
@@ -325,8 +333,8 @@
         <a href="#home" class="logo logo-img" style="margin-bottom:1rem"><img src="assets/img/logo-wasteheat-marine.png" alt="WasteHeat Marine" width="500" height="150" loading="lazy"></a>
         <p>WasteHeat Marine merupakan produk tugas milik Kelompok 5 dari Kelas KBT 25 yang menghubungkan pemilik kapal dengan konsultan teknis untuk pemanfaatan panas buang dan efisiensi energi.</p>
       </div>
-      <div><h4>Layanan</h4><ul><li><a href="#layanan">Check-Up</a></li><li><a href="#layanan">Action Plan &amp; Expert Matching</a></li><li><a href="#layanan">Performance Monitoring</a></li></ul></div>
-      <div><h4>Kontak</h4><ul><li>Email: wasteheatmarine@gmail.com</li><li>WhatsApp: +62 811-1111-1111</li><li>Instagram: @wasteheatmarine</li></ul></div>
+      <div><h2>Layanan</h2><ul><li><a href="#layanan">Check-Up</a></li><li><a href="#layanan">Action Plan &amp; Expert Matching</a></li><li><a href="#layanan">Performance Monitoring</a></li></ul></div>
+      <div><h2>Kontak</h2><ul><li>Email: wasteheatmarine@gmail.com</li><li>WhatsApp: +62 811-1111-1111</li><li>Instagram: @wasteheatmarine</li></ul></div>
     </div>
     <div class="foot-bottom"><span>© <span id="year"></span> WasteHeat Marine</span><span>Prototipe untuk Demo Day</span></div>
   </div>

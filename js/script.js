@@ -32,18 +32,27 @@
   }, { threshold: .12 });
   $$(".reveal").forEach((el, i) => { el.style.transitionDelay = (i % 3) * 80 + "ms"; rev.observe(el); });
 
-  /* 5. Filter produk (pengganti Filterizr) */
-  $$("#journey button").forEach(btn => btn.addEventListener("click", () => {
-    $$("#journey button").forEach(b => b.classList.toggle("active", b === btn));
-    const step = btn.dataset.step;
-    $$(".product").forEach(p => p.classList.toggle("dim", step !== "all" && p.dataset.step !== step));
-  }));
-
   /* 6. Tabs fase */
-  $$(".phase-tabs button").forEach(btn => btn.addEventListener("click", () => {
-    $$(".phase-tabs button").forEach(b => b.classList.toggle("active", b === btn));
+  const tabs = $$(".phase-tabs [role=tab]");
+  const selectTab = btn => {
+    tabs.forEach(b => {
+      const on = b === btn;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on);
+      b.tabIndex = on ? 0 : -1;
+    });
     $$(".phase").forEach(p => p.classList.toggle("active", p.id === "phase-" + btn.dataset.phase));
-  }));
+  };
+  tabs.forEach((btn, i) => {
+    btn.addEventListener("click", () => selectTab(btn));
+    btn.addEventListener("keydown", e => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      selectTab(next); next.focus();
+    });
+  });
 
   /* 7. FAQ accordion */
   $$(".faq-item button").forEach(btn => btn.addEventListener("click", () => {
