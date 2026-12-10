@@ -122,6 +122,16 @@ footer .logo-img img{height:48px}
 .policy p{font-size:.9rem;color:#d3d5fc}
 
 /* ============ 7. STATUS ORDER (demo) ============ */
+/* Estimasi biaya */
+.estimate{background:#fff}
+.estimate-card{display:grid;grid-template-columns:1.1fr 1fr;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #e3e6f5}
+.estimate-fields{padding:2rem;display:grid;gap:1.1rem;align-content:start;background:var(--paper)}
+.estimate-result{padding:2rem;background:var(--navy-900);color:#fff;display:flex;flex-direction:column;gap:.5rem}
+.est-label{color:var(--steel);font-size:.9rem}
+.est-price{font:700 clamp(2rem,4vw,2.6rem)/1.1 var(--f-head);color:var(--yellow);letter-spacing:-.03em}
+.est-meta{color:var(--steel);font-size:.9rem}
+.est-note{color:#d3d5fc;font-size:.88rem;margin:.4rem 0 1rem}
+.estimate-result .btn{align-self:flex-start;margin-top:auto}
 .tracker{background:var(--paper)}
 .tracker-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:2.5rem;align-items:start}
 .track-form{display:flex;gap:.6rem;margin-top:1.4rem}
@@ -239,6 +249,9 @@ footer a:hover{color:#fff}
 }
 /* HP (≤640px) */
 @media (max-width:640px){
+  .estimate-card{grid-template-columns:1fr}
+  .estimate-fields,.estimate-result{padding:1.4rem}
+  .estimate-result .btn{align-self:stretch;justify-content:center;text-align:center}
   section{padding:64px 0}
   .container{width:min(100% - 2rem,var(--container))}
   .hero{padding:48px 0 340px;background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.95) 55%,rgba(255,255,255,0) 72%) no-repeat,url("../assets/img/hero-background.jpg") 85% 100%/auto 300px no-repeat #fff}

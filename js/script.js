@@ -118,5 +118,34 @@
   }
   $$("[required]", form).forEach(i => i.addEventListener("input", () => i.closest(".field").classList.remove("invalid")));
 
+  /* 10. Estimasi biaya. HARGA = harga per kapal per proyek (Rupiah).
+     null = belum diisi; tampil "Hubungi kami". Isi sesuai matriks harga tim. */
+  const HARGA = {
+    "Kapal kargo / bulk carrier":   { checkup: 1320000, plan: 2640000, monitor: 4400000 },
+    "Kapal tanker":                 { checkup: 1440000, plan: 2880000, monitor: 4800000 },
+    "Kapal penumpang / ferry":      { checkup: 1260000, plan: 2520000, monitor: 4200000 },
+    "Kapal tunda (tug) / tongkang": { checkup: 1080000, plan: 2160000, monitor: 3600000 },
+    "Kapal ikan":                   { checkup: 1020000, plan: 2040000, monitor: 3400000 }
+  };
+  const LAYANAN_KEY = ["checkup", "plan", "monitor"];
+  const estKapal = $("#estKapal"), estLayanan = $("#estLayanan"), estJumlah = $("#estJumlah");
+  const rupiah = n => "Rp" + n.toLocaleString("id-ID");
+  const updateEstimate = () => {
+    const n = Math.max(1, parseInt(estJumlah.value, 10) || 1);
+    const base = HARGA[estKapal.value]?.[LAYANAN_KEY[estLayanan.selectedIndex]];
+    $("#estPrice").textContent = base ? rupiah(base * n) : "Hubungi kami";
+    $("#estMeta").textContent = `${n} kapal · Per proyek`;
+  };
+  [estKapal, estLayanan, estJumlah].forEach(el => el.addEventListener("input", updateEstimate));
+  updateEstimate();
+
+  /* Tombol Ajukan: isi otomatis formulir dengan pilihan estimasi */
+  $("#estAjukan").addEventListener("click", () => {
+    $("#kapal").value = estKapal.value;
+    $("#jenisLayanan").value = estLayanan.value;
+    $("#jumlah").value = Math.max(1, parseInt(estJumlah.value, 10) || 1);
+    ["#kapal", "#jenisLayanan", "#jumlah"].forEach(s => $(s).closest(".field").classList.remove("invalid"));
+  });
+
   $("#year").textContent = new Date().getFullYear();
 })();

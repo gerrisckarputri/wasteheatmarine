@@ -183,6 +183,42 @@
   </div>
 </section>
 
+<!-- ===== ESTIMASI BIAYA ===== -->
+<section class="estimate" id="estimasi">
+  <div class="container estimate-wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Estimasi Biaya</span>
+      <h2>Estimasi Biaya Konsultasi</h2>
+      <p>Temukan estimasi layanan yang sesuai dengan kebutuhan kapal Anda.</p>
+    </div>
+
+    <div class="estimate-card reveal">
+      <div class="estimate-fields">
+        <div class="field"><label for="estKapal">Jenis kapal</label>
+          <select id="estKapal">
+            <option>Kapal kargo / bulk carrier</option><option>Kapal tanker</option><option>Kapal penumpang / ferry</option>
+            <option>Kapal tunda (tug) / tongkang</option><option>Kapal ikan</option>
+          </select></div>
+        <div class="field"><label for="estLayanan">Layanan yang dibutuhkan</label>
+          <select id="estLayanan">
+            <option>Waste Heat &amp; Energy Check-Up</option>
+            <option>Waste Heat Action Plan &amp; Expert Matching</option>
+            <option>Energy &amp; Waste Heat Performance Monitoring</option>
+          </select></div>
+        <div class="field"><label for="estJumlah">Jumlah kapal</label>
+          <input id="estJumlah" type="number" min="1" value="1" inputmode="numeric"></div>
+      </div>
+      <div class="estimate-result" aria-live="polite">
+        <p class="est-label">Estimasi harga layanan mulai dari</p>
+        <p class="est-price" id="estPrice">–</p>
+        <p class="est-meta" id="estMeta">1 kapal · Per proyek</p>
+        <p class="est-note">Harga final menyesuaikan spesifikasi kapal dan lingkup pekerjaan yang disepakati.</p>
+        <a href="#brief" class="btn btn-heat" id="estAjukan">Ajukan Konsultasi →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== FORM BRIEF ===== -->
 <section class="brief" id="brief">
   <div class="container brief-wrap">
